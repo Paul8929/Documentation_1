@@ -1,0 +1,122 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  color: black;
+  overflow-x: hidden;
+}
+
+code {
+  font-family: "Source Code Pro", sans-serif;
+  background-color: rgb(216, 215, 215);
+  border: 1px solid black;
+  border-radius: 5px;
+  color: rgb(175, 16, 16);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+}
+
+.header__language {
+  margin-right: 80px;
+}
+
+.header__nav {
+  flex-grow: 1;
+}
+
+.menu {
+  display: flex;
+  padding-left: 0;
+  list-style: none;
+}
+
+.menu__item {
+  position: relative;
+  margin: 0 10px;
+  color: black;
+}
+
+.menu__item:first-of-type::after {
+  content: "/";
+  position: absolute;
+  top: 0;
+  right: -12px;
+}
+
+.menu__link {
+  color: black;
+}
+
+.main {
+  padding: 30px;
+}
+
+.sid-menu__item {
+  position: relative;
+  margin-bottom: 90px;
+  padding-left: 40px;
+  width: 600px;
+}
+
+.sid-menu__item::before {
+  content: "1";
+  position: absolute;
+  top: 7px;
+  left: 2px;
+}
+
+.sid-menu__item:nth-of-type(2)::before {
+  content: "2";
+}
+
+.sid-menu__item:nth-of-type(3)::before {
+  content: "3";
+}
+
+.sid-menu__item:nth-of-type(4)::before {
+  content: "4";
+}
+
+.sid-menu__link {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: black;
+
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: black;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.main {
+  display: flex;
+}
+
+
+article {
+  padding-bottom: 100px;
+}
